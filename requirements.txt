@@ -1,0 +1,10 @@
+pandas
+numpy
+tqdm
+faiss-cpu
+rank-bm25
+sentence-transformers
+scikit-learn
+joblib
+streamlit
+python-docx

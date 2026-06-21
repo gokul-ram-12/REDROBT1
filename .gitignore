@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Exclude large data/model files
+data/candidates.jsonl
+artifacts/
+
+# Exclude zip archives
+*.zip
